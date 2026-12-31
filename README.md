@@ -1,64 +1,50 @@
 <div align="center">
 
-<img src="./banner.png" alt="Retrofuturist illustration of radio towers, scientific instruments, and exploration" width="100%" />
+<img src="./banner.png" alt="Retrofuturist illustration inspired by vintage science and exploration" width="100%" />
 
-# METICULOUS GOBLIN
+# Meticulous Goblin
 
-**SYSTEMS · SIGNALS · STRANGE IDEAS**
-
-`[ EXPLORING THE INTERSECTION OF CODE, CURIOSITY & CREATION ]`
+**Technology, creativity, and curiosity.**
 
 </div>
 
----
-
-### 01 / ABOUT THE OPERATOR
+## About Me
 
 Hey, I'm **meticulousgoblin**. I enjoy figuring out how things work, building useful tools, and following interesting ideas wherever they lead.
 
-My interests live somewhere between **cybersecurity, Linux, programming, web development, and the wonderfully strange corners of technology**. In my free time, I like making websites, experimenting with code, and learning something new just for the fun of it.
+I'm interested in **cybersecurity, Linux, programming, and web development**. In my free time, I like making websites, experimenting with code, and learning new things just for the fun of it.
 
-I'm also drawn to old technology, radio, maps, languages, unusual history, art, and the kind of projects that begin with *"What happens if I try this?"*
+Outside of technology, I'm interested in radio, maps, languages, unusual history, art, and exploring new places.
 
-> **FIELD NOTE 001:** Curiosity is a technical skill.
+## Featured Project
 
-### 02 / FEATURED TRANSMISSION
+### 🧭 [Open Road Intel](https://openroadintel.com)
 
-#### 🧭 [OPEN ROAD INTEL](https://openroadintel.com)
+An AI-assisted travel planner for people who like taking the interesting route.
 
-**An AI-assisted travel planner for people who like taking the interesting route.**
+This is a personal website project inspired by my love of road trips, maps, and discovering places off the beaten path.
 
-A personal web project exploring smarter itineraries, discovery, and the joy of getting off the beaten path. Built out of a love for road trips, maps, and making things for the web.
+**[Explore Open Road Intel →](https://openroadintel.com)**
 
-**[VISIT THE WEBSITE →](https://openroadintel.com)**
-
-### 03 / WORKBENCH
-
-A few other experiments from the archive:
+## Other Projects
 
 - **[GothPomo](https://github.com/meticulousgoblin/GothPomo)** · Java experiments
 - **[UltraShape2](https://github.com/meticulousgoblin/UltraShape2)** · A geometry learning tool
 - **[elast](https://github.com/meticulousgoblin/elast)** · A Python elasticity calculator
 
-Not everything here is polished. Some repositories are experiments, some are coursework, and some are simply ideas worth trying.
+Some of my repositories are works in progress, coursework, or small experiments. I enjoy documenting what I learn along the way.
 
-### 04 / AREAS OF INTEREST
+## Interests & Tools
 
-`LINUX` `CYBERSECURITY` `WEB DEVELOPMENT` `PYTHON` `JAVA` `AZURE`
+`Linux` `Cybersecurity` `Web Development` `Python` `Java` `Azure`
 
-`AI` `AUTOMATION` `RADIO` `GEOGRAPHY` `LANGUAGES` `DESIGN`
-
-### 05 / OPERATING PHILOSOPHY
-
-I like technology that is **useful, understandable, and a little imaginative**. Good projects solve real problems; great projects make you curious enough to keep exploring.
-
-<div align="center">
+`AI` `Automation` `Radio` `Geography` `Languages` `Design`
 
 ---
 
-**END OF TRANSMISSION**
+<div align="center">
 
-*Built with curiosity. Maintained by a goblin.*
+*Always learning. Usually building something.*
 
 </div>
 
